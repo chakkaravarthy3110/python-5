@@ -37,3 +37,17 @@ High-risk patients are identified based on abnormal health parameter values. The
 10. Age Group Analysis
 
 Patient data is analyzed across different age groups. This helps understand how health conditions vary with age. It identifies age-related health risks.
+
+<img width="580" height="496" alt="image" src="https://github.com/user-attachments/assets/f7345688-0f43-40e7-a4f1-ae7c0369b1e2" />
+<img width="389" height="411" alt="image" src="https://github.com/user-attachments/assets/7ab1feab-2f3a-4799-ab6f-2e647fb4edd1" />
+<img width="580" height="455" alt="image" src="https://github.com/user-attachments/assets/44e5677e-2ac3-4d46-a0db-467b4f610197" />
+<img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/1fac31e3-83f0-49a2-a557-9eb7e44b0fa9" />
+<img width="552" height="435" alt="image" src="https://github.com/user-attachments/assets/e3415f40-5fcb-4cc8-acf6-3e5d49b1d2d3" />
+<img width="607" height="527" alt="image" src="https://github.com/user-attachments/assets/dc2fc82c-08a8-4155-b0e9-ac84074c8618" />
+
+
+
+
+
+
+
